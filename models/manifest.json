@@ -1,0 +1,10 @@
+{
+  "source_revision": "afb590900d02671573282bc7266862e72f322700",
+  "models": [
+    {"name": "heocr_modern_measured", "file": "heocr_modern_measured.traineddata", "size": 5678607, "sha256": "17b957f3998d334efda3208bdd49e334e7c4d4da760291e73fec7b013d5ca680", "license": "Apache-2.0"},
+    {"name": "ppocrv5_mobile_det", "file": "ppocrv5_mobile_det.onnx", "size": 4826518, "sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d", "license": "Apache-2.0"},
+    {"name": "heocr_lines_modern", "file": "heocr_lines_modern.onnx", "size": 16933302, "sha256": "e541e4b3c271e75876200eba6d406a6c955f9ed9206d99d72632ad549f9ebd18", "license": "Apache-2.0"},
+    {"name": "order", "file": "order.onnx", "size": 2511762, "sha256": "23b2ce2cf41075262239af1542a4dbacb6a2c5356cde52d91bce05a064b6b4ad", "license": "Apache-2.0"},
+    {"name": "uvdoc_flat_int8", "file": "uvdoc_flat_int8.onnx", "size": 7966657, "sha256": "a09e0eb4b4f1c046408b9c92c059c9c56cf6f15ab1ea454593b42ad86f558803", "license": "MIT"}
+  ]
+}
